@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "eQQkCQ099aGWULxr2qBvXhZv+2/L1oTWcbQv/eOj9u3LxKuuoto5H2VLVLZSyK3ahVw1lS+wYOykpmeZJzLDuQ==",
+  "success": true,
+  "projectFilePath": "/home/montrell12/projects/IShop-Admin/IShop-Admin.fsproj",
+  "expectedPackageFiles": [
+    "/home/montrell12/.nuget/packages/fsharp.core/8.0.102/fsharp.core.8.0.102.nupkg.sha512",
+    "/home/montrell12/.nuget/packages/fsharp.systemtextjson/1.3.13/fsharp.systemtextjson.1.3.13.nupkg.sha512",
+    "/home/montrell12/.nuget/packages/giraffe/8.2.0/giraffe.8.2.0.nupkg.sha512",
+    "/home/montrell12/.nuget/packages/giraffe.viewengine/1.4.0/giraffe.viewengine.1.4.0.nupkg.sha512",
+    "/home/montrell12/.nuget/packages/microsoft.io.recyclablememorystream/3.0.1/microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512",
+    "/home/montrell12/.nuget/packages/system.text.json/8.0.6/system.text.json.8.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
